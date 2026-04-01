@@ -1,0 +1,49 @@
+* {
+    padding: 0px;
+    margin: 0px;
+}
+
+html {
+    background-color: antiquewhite;
+}
+
+table.Bråktal {
+  font-family: "Times New Roman", Times, serif;
+  border: 6px solid #24943A;
+  background-color: #D4EED1;
+  width: 100%;
+  text-align: center;
+}
+table.Bråktal td, table.Bråktal th {
+  border: 4px solid #24943A;
+  padding: 3px 2px;
+}
+table.Bråktal tbody td {
+  font-size: 24px;
+}
+table.Bråktal thead {
+  background: #24943A;
+  background: -moz-linear-gradient(top, #5baf6b 0%, #3a9e4d 66%, #24943A 100%);
+  background: -webkit-linear-gradient(top, #5baf6b 0%, #3a9e4d 66%, #24943A 100%);
+  background: linear-gradient(to bottom, #5baf6b 0%, #3a9e4d 66%, #24943A 100%);
+  border-bottom: 0px solid #444444;
+}
+table.Bråktal thead th {
+  font-size: 19px;
+  font-weight: bold;
+  color: #F0F0F0;
+  text-align: center;
+  border-left: 2px solid #24943A;
+}
+table.Bråktal thead th:first-child {
+  border-left: none;
+}
+
+.map {
+    padding-top: 5rem;
+    text-align: center;
+}
+
+.map iframe {
+    border: 7px solid #24943A;
+}
